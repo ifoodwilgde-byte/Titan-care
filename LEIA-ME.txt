@@ -1,0 +1,17 @@
+TITAN CARE — PWA pessoal
+
+Conteúdo:
+- index.html: aplicativo completo, interface responsiva.
+- manifest.webmanifest: configuração instalável.
+- sw.js: cache offline básico.
+- icon.svg: ícone.
+
+Como instalar:
+1. Hospede a pasta em um endereço HTTPS (por exemplo, GitHub Pages ou Netlify).
+2. Abra o endereço no Chrome do Android.
+3. Menu ⋮ > Instalar aplicativo (ou Adicionar à tela inicial).
+
+Importante:
+- Os dados ficam no armazenamento local do navegador. Use Exportar backup regularmente.
+- Para PWA instalável/offline, precisa estar hospedado em HTTPS ou localhost.
+- Plano de manutenção inicial contém referências provisórias da família CG 160. Confirmar no manual específico da Titan 2027 e na concessionária antes de executar serviços.

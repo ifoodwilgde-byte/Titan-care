@@ -1,0 +1,17 @@
+{
+  "name": "Titan Care — Honda CG 160 Titan 2027",
+  "short_name": "Titan Care",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b0c0f",
+  "theme_color": "#101114",
+  "description": "Central pessoal de manutenção e conservação da sua Titan.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
